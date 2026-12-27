@@ -798,3 +798,52 @@ Frappez par-derrière si vous le pouvez, et partez si vous ne le pouvez pas. Un 
 �4Briarwatch - Harlan Pike�Everything on these shelves has been counted twice, $N. Once by me, and once by me again, because the first count was too good to be true. What do you need? *sI'd like to browse your goods.�'#Ich möchte mir Eure Waren ansehen.�"I'd like to browse your goods.���Alles in diesen Regalen ist zweimal gezählt, $N. Einmal von mir, und dann noch einmal von mir, weil die erste Zahl zu schön war, um wahr zu sein. Was braucht Ihr?���Everything on these shelves has been counted twice, $N. Once by me, and once by me again, because the first count was too good to be true. What do you need?���Tout ce qui est sur ces étagères a été compté deux fois, $N. Une fois par moi, et encore une fois par moi, parce que le premier compte était trop beau pour être vrai. Que vous faut-il ?���Всё на этих полках пересчитано дважды, $N. Один раз мной, и ещё раз мной же, потому что первый счёт был слишком хорош, чтобы быть правдой. Что вам нужно?
 �5Briarwatch - Smith�Blades, spears, a bit of mail - pick what you like, $N. Nails are another matter. Every nail I make goes to Wilmot, and Wilmot sleeps on the box. *sI'd like to browse your goods.�'#Ich möchte mir Eure Waren ansehen.�"I'd like to browse your goods.���Klingen, Speere, ein bisschen Kettenzeug - nehmt, was Euch gefällt, $N. Bei Nägeln sieht es anders aus. Jeder Nagel, den ich schmiede, geht an Wilmot, und Wilmot schläft auf der Kiste.���Blades, spears, a bit of mail - pick what you like, $N. Nails are another matter. Every nail I make goes to Wilmot, and Wilmot sleeps on the box.���Des lames, des lances, un peu de mailles : prenez ce qui vous plaît, $N. Pour les clous, c'est autre chose. Chaque clou que je forge va à Wilmot, et Wilmot dort sur la caisse.���Клинки, копья, немного кольчуги - берите что нравится, $N. Гвозди - другое дело. Каждый мой гвоздь уходит к Уилмоту, а Уилмот спит на ящике.
 �6Briarwatch - Cook}Sit down before you fall down, $N. Forty mouths in this camp, one kettle, and not one of them has ever washed a bowl. Hungry? *sI'd like to browse your goods.�'#Ich möchte mir Eure Waren ansehen.�"I'd like to browse your goods.���Setzt Euch, bevor Ihr umfallt, $N. Vierzig Mäuler in diesem Lager, ein Kessel, und keiner von ihnen hat je eine Schüssel gespült. Hunger?��}Sit down before you fall down, $N. Forty mouths in this camp, one kettle, and not one of them has ever washed a bowl. Hungry?���Asseyez-vous avant de tomber, $N. Quarante bouches dans ce camp, une marmite, et pas une n'a jamais lavé un bol. Vous avez faim ?���Садитесь, пока не упали, $N. Сорок ртов в этом лагере, один котёл, и ни один ещё ни разу не вымыл миску. Голодны?
+�xMaud Ashlar - Greeting�Mind your head, $N. Things fall here. Mostly small things.
+
+If you came to help, the stones are over there. If you came to look, stay on the path and leave my plan under its bottle.  *�What are you building here? y�Was baut Ihr hier?�What are you building here?�Que construisez-vous ici ?�*&Что вы здесь строите?*�How long will it take? z�Wie lange wird das dauern?�How long will it take?�($Combien de temps cela prendra-t-il ?�62Сколько времени это займёт?*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Achtet auf Euren Kopf, $N. Hier fällt manchmal etwas herunter. Meistens etwas Kleines.
+
+Wollt Ihr helfen, dort drüben liegen die Steine. Wollt Ihr nur schauen, bleibt auf dem Weg und lasst meinen Plan unter seiner Flasche.���Mind your head, $N. Things fall here. Mostly small things.
+
+If you came to help, the stones are over there. If you came to look, stay on the path and leave my plan under its bottle.���Attention à votre tête, $N. Il tombe des choses, ici. Surtout des petites.
+
+Si vous venez aider, les pierres sont là-bas. Si vous venez regarder, restez sur le chemin et laissez mon plan sous sa bouteille.���Берегите голову, $N. Здесь иногда падает всякое. Чаще мелочь.
+
+Если вы пришли помочь, камни вон там. Если посмотреть, не сходите с тропы и не трогайте мой план под бутылкой.
+�yMaud Ashlar - What�Haven. All of it.
+
+This wall is only where we start. The Haven you see is a gate, a square and a good inn. The Haven on my plan has streets for a whole city, and room for everyone who comes down that road looking for a roof.
+
+Today it is one wall and nine tired people. Every city was that once.  *�I have another question. x�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Haven. Ganz Haven.
+
+Diese Mauer ist nur der Anfang. Das Haven, das Ihr seht, ist ein Tor, ein Platz und ein gutes Gasthaus. Das Haven auf meinem Plan hat Straßen für eine ganze Stadt und Platz für jeden, der auf dieser Straße kommt und ein Dach sucht.
+
+Heute sind es eine Mauer und neun müde Leute. So hat jede Stadt einmal angefangen.���Haven. All of it.
+
+This wall is only where we start. The Haven you see is a gate, a square and a good inn. The Haven on my plan has streets for a whole city, and room for everyone who comes down that road looking for a roof.
+
+Today it is one wall and nine tired people. Every city was that once.���Havre. Tout entière.
+
+Ce mur n’est que le début. Havre, telle que vous la voyez, c’est une porte, une place et une bonne auberge. Havre, telle que je l’ai dessinée, a des rues pour toute une ville, et de la place pour chacun de ceux qui descendent cette route en quête d’un toit.
+
+Aujourd’hui, c’est un mur et neuf personnes fatiguées. Toutes les villes ont commencé ainsi.���Хейвен. Весь целиком.
+
+Эта стена только начало. Хейвен, который вы видите, это ворота, площадь и хороший трактир. В Хейвене на моём плане улиц хватит на целый город, и место найдётся каждому, кто придёт по этой дороге искать крышу над головой.
+
+Сегодня это одна стена и девять усталых людей. Так начинался любой город.
+�zMaud Ashlar - How Long�Longer than Watch-Captain Corwin Ashby hopes, and not as long as my masons say.
+
+Stone does not care about hurry, $N. Come by now and then. There will always be a little more of it than last time.  *�I have another question. x�$ Ich habe noch eine andere Frage.�I have another question.�J'ai une autre question.�-)У меня есть ещё вопрос.*Y	Farewell. �
+Lebt wohl.�	Farewell.�
+Au revoir.�Прощайте.���Länger, als Wachhauptmann Corwin Ashby hofft, und nicht so lange, wie meine Steinmetze sagen.
+
+Stein kümmert es nicht, ob es jemand eilig hat, $N. Schaut hin und wieder vorbei. Es wird jedes Mal ein kleines Stück mehr dastehen.���Longer than Watch-Captain Corwin Ashby hopes, and not as long as my masons say.
+
+Stone does not care about hurry, $N. Come by now and then. There will always be a little more of it than last time.���Plus longtemps que le capitaine du guet Corwin Ashby ne l’espère, et moins que ne le disent mes tailleurs de pierre.
+
+La pierre se moque bien qu’on soit pressé, $N. Passez de temps en temps. Il y en aura toujours un peu plus que la dernière fois.���Дольше, чем надеется капитан стражи Корвин Эшби, и не так долго, как говорят мои каменотёсы.
+
+Камню нет дела до спешки, $N. Заглядывайте иногда. Каждый раз здесь будет стоять чуть больше, чем в прошлый.
